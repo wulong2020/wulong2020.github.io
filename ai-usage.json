@@ -1,1 +1,1 @@
-{"services": [{"days_left": 3, "name": "Muse 周额度", "plan": "免费档", "remaining_pct": 38, "reset": "12/14 周一 12:44", "used_pct": 62}, {"name": "Muse 额外 Token 池", "note": "周额度用完后自动接管", "remaining_pct": 100, "tokens_left": "28B tokens", "used_pct": 0}], "updated_at": "12/11 08:03"}
+{"services": [{"days_left": 3, "name": "Muse 周额度", "plan": "免费档", "remaining_pct": 36, "reset": "12/14 周一 12:44", "used_pct": 64}, {"name": "Muse 额外 Token 池", "note": "周额度用完后自动接管", "remaining_pct": 100, "tokens_left": "28B tokens", "used_pct": 0}], "updated_at": "12/11 09:59"}
